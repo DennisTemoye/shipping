@@ -33,7 +33,7 @@ export default function Hero() {
                     transition={{ duration: 0.8, ease: "easeOut" }}
                     className="max-w-2xl"
                 >
-                    <h1 className="text-5xl md:text-7xl lg:text-8xl font-medium text-white leading-[1.05] tracking-tight mb-10">
+                    <h1 className="text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-medium text-white leading-[1.05] tracking-tight mb-10">
                         Ready to <br/> streamline your <br/> shipping game?
                     </h1>
                     
