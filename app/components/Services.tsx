@@ -8,12 +8,12 @@ const services = [
     {
         id: "01",
         title: "Ocean cargo",
-        image: "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?q=80&w=2069&auto=format&fit=crop"
+        image: "https://images.unsplash.com/photo-1688786063751-a91b041b7821?q=80&w=2070&auto=format&fit=crop"
     },
     {
         id: "02",
         title: "Air cargo",
-        image: "https://images.unsplash.com/photo-1521111998-33bc93892782?q=80&w=2070&auto=format&fit=crop"
+        image: "https://images.unsplash.com/photo-1570710891163-6d3b5c47248b?q=80&w=2070&auto=format&fit=crop"
     },
     {
         id: "03",

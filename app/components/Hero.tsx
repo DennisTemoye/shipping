@@ -1,11 +1,15 @@
 'use client';
 
+import { useState } from 'react';
 import Image from 'next/image';
 import { Play } from 'lucide-react';
 import Navbar from './Navbar';
 import { motion } from 'framer-motion';
+import VideoModal from './VideoModal';
 
 export default function Hero() {
+  const [isVideoOpen, setIsVideoOpen] = useState(false);
+
   return (
     <div className="relative w-full h-[95vh] min-h-[700px] p-4 bg-white dark:bg-black">
         {/* Main Hero Container with rounded corners */}
@@ -55,7 +59,10 @@ export default function Hero() {
                     <span className="text-xs text-white/70 mb-1 font-mono">01<span className="text-white/40">/03</span></span>
                     <span className="text-xl font-medium leading-tight">See how we<br/>work.</span>
                 </div>
-                <div className="relative w-36 h-24 rounded-lg overflow-hidden shadow-lg group cursor-pointer border border-white/10">
+                <div 
+                    onClick={() => setIsVideoOpen(true)}
+                    className="relative w-36 h-24 rounded-lg overflow-hidden shadow-lg group cursor-pointer border border-white/10"
+                >
                     <Image 
                         src="https://images.unsplash.com/photo-1566576912906-600aceeb7aef?q=80&w=1000&auto=format&fit=crop" 
                         fill
@@ -79,6 +86,12 @@ export default function Hero() {
                 <span className="text-4xl font-mono text-white tracking-[10px]">5302987</span>
             </div>
         </div>
+
+        <VideoModal 
+            isOpen={isVideoOpen} 
+            onClose={() => setIsVideoOpen(false)} 
+            videoUrl="https://www.youtube.com/embed/Yysw5uq2ELQ"
+        />
     </div>
   );
 }
